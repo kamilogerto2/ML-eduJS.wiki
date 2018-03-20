@@ -20,7 +20,7 @@ Usage bagging is similiar to usage of decision tree learning algorithms:
 
 Full example of usage you can find [here](https://github.com/kamilogerto2/ML-eduJS/blob/master/examples/adults-test-bagging/adults-bagging.js).
 
-##Random Forest
+## Random Forest
 Usage bagging is similiar to usage of bagging:
 
 ```
