@@ -1,4 +1,4 @@
-For know library offers two algorithms - bagging and random forest.
+For now library offers two algorithms - bagging and random forest.
 
 ## Bagging
 Usage bagging is similiar to usage of decision tree learning algorithms:
